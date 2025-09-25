@@ -1,0 +1,33 @@
+{
+  "name": "flex-outbound-call-plugin",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "flex-plugin start",
+    "build": "flex-plugin build",
+    "deploy": "flex-plugin deploy",
+    "clear": "flex-plugin clear",
+    "test": "flex-plugin test",
+    "dev": "twilio flex:plugins:start --name=\"flex-outbound-call-plugin\"",
+    "stop": "twilio flex:plugins:stop"
+  },
+  "dependencies": {
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "@twilio/flex-plugin": "7.1.2",
+    "twilio-sync": "^4.0.3"
+  },
+  "devDependencies": {
+    "@twilio/flex-ui": "2.13.3",
+    "@twilio/flex-plugin-scripts": "7.1.2",
+    "react-test-renderer": "17.0.2"
+  },
+  "engines": {
+    "node": ">=24.0.0",
+    "npm": ">=10.0.0"
+  },
+  "resolutions": {
+    "react": "17.0.2",
+    "react-dom": "17.0.2"
+  }
+}
