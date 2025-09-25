@@ -76,6 +76,20 @@ POST to `http://localhost:3000/trigger-outbound-call` with:
 5. Plugin triggers `StartOutboundCall` action
 6. Consultant sees outbound call initiated in Flex
 
+## Demo Screenshots
+
+### 1. Server Running Locally and Request Received
+
+<img src="./screenshots/1-running-server-locally-and-received-request.png" width="360" alt="Server receiving request">
+
+### 2. Browser Console Logs
+
+<img src="./screenshots/2-devtools-console-logs.png" width="600" alt="Console logs showing Sync Stream messages">
+
+### 3. Outbound Call Started in Flex
+
+<img src="./screenshots/3-outbound-call-started.png" width="600" alt="Flex showing initiated outbound call">
+
 ## Integration with External System
 
 Configure your external system to POST to the server endpoint when consultant clicks dial:

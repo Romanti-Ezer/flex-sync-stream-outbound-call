@@ -3,11 +3,11 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "flex-plugin start",
-    "build": "flex-plugin build",
-    "deploy": "flex-plugin deploy",
-    "clear": "flex-plugin clear",
-    "test": "flex-plugin test",
+    "start": "twilio flex:plugins:start",
+    "build": "twilio flex:plugins:build",
+    "deploy": "twilio flex:plugins:deploy",
+    "clear": "twilio flex:plugins:clear",
+    "test": "twilio flex:plugins:test",
     "dev": "twilio flex:plugins:start --name=\"flex-outbound-call-plugin\"",
     "stop": "twilio flex:plugins:stop"
   },
